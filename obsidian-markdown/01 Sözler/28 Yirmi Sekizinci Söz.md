@@ -15,7 +15,7 @@ source_url: https://www.risaleinur.hizmetvakfi.org/
 
 Şu söz, cennete dairdir.
 
-Şu Söz’ün iki makamı var. Birinci Makam, cennetin bazı letaifine işaret eder. Fakat Onuncu Söz’de [[.10 Onuncu Söz#Birinci Hakikat|on iki hakikat-i kātıa]] ile gayet kat’î bir surette ve bu Söz’ün İkinci Makamı’nda Onuncu Söz’ün hülâsası ve esası, müteselsil gayet metin Arabî bir [[06.05 Lâsiyyemalar|bürhan-ı kat’î]] ile gayet parlak bir tarzda vücudu ispat olunan cennetin ispat-ı vücudundan bahis değil belki şu makamda yalnız sual ve cevaba ve tenkide medar olan birkaç ahval-i cennetten bahseder. Eğer tevfik-i İlahî refik olsa sonra azîm bir söz, o muazzam hakikate dair yazılacaktır, inşâallah.
+Şu Söz’ün iki makamı var. Birinci Makam, cennetin bazı letaifine işaret eder. Fakat Onuncu Söz’de [[10 Onuncu Söz#Birinci Hakikat|on iki hakikat-i kātıa]] ile gayet kat’î bir surette ve bu Söz’ün İkinci Makamı’nda Onuncu Söz’ün hülâsası ve esası, müteselsil gayet metin Arabî bir [[05 Lâsiyyemalar|bürhan-ı kat’î]] ile gayet parlak bir tarzda vücudu ispat olunan cennetin ispat-ı vücudundan bahis değil belki şu makamda yalnız sual ve cevaba ve tenkide medar olan birkaç ahval-i cennetten bahseder. Eğer tevfik-i İlahî refik olsa sonra azîm bir söz, o muazzam hakikate dair yazılacaktır, inşâallah.
 
 <p class="arabic" dir="rtl">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحٖيمِ<br/>وَبَشِّرِ الَّذٖينَ اٰمَنُوا وَعَمِلُوا الصَّالِحَاتِ اَنَّ لَهُمْ جَنَّاتٍ تَجْرٖى مِنْ تَحْتِهَا الْاَنْهَارُ كُلَّمَا رُزِقُوا مِنْهَا مِنْ ثَمَرَةٍ رِزْقًا قَالُوا هٰذَا الَّذٖى رُزِقْنَا مِنْ قَبْلُ وَ اُتُوا بِهٖ مُتَشَابِهًا وَ لَهُمْ فٖيهَٓا اَزْوَاجٌ مُطَهَّرَةٌ وَهُمْ فٖيهَا خَالِدُونَ</p>
 

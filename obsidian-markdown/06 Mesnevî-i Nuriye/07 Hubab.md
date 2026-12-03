@@ -452,4 +452,4 @@ Ecnebilerden alınan maddî bilgiler, sanat ve terakkiyata ait ise lâzımdır. 
 
 [^hâşiye3]: Ehemmiyetli.
 
-[^hâşiye4]: Hâlık-ı Kerim, kendi mülkünü senden satın alıyor; Cennet gibi büyük bir fiyat veriyor. Hem o mülkü senin için güzelce muhafaza ediyor, kıymetini yükselttiriyor. Yine sana hem bâkî hem mükemmel bir surette verecektir. Bknz: [[.06 Altıncı Söz|Altıncı Söz]]
+[^hâşiye4]: Hâlık-ı Kerim, kendi mülkünü senden satın alıyor; Cennet gibi büyük bir fiyat veriyor. Hem o mülkü senin için güzelce muhafaza ediyor, kıymetini yükselttiriyor. Yine sana hem bâkî hem mükemmel bir surette verecektir. Bknz: [[06 Altıncı Söz|Altıncı Söz]]
